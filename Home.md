@@ -1,1 +1,1 @@
-Welcome to the Digispark-Keyboard wiki!
+ [Windows 10 - Disable Defender and firewall](https://github.com/stefan863/Digispark-Keyboard/wiki/Disable-firewall-&-Windows-Defender-via-Powershell)
